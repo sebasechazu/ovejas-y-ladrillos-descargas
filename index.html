@@ -19,18 +19,21 @@ section,footer{padding:clamp(36px,6vw,80px) max(5vw,16px)}
 section>*,footer>*{max-width:1160px;margin-inline:auto}
 h1,h2{font-family:Pixelify,Nunito,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
 h1{font-size:clamp(40px,7vw,68px)}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
-h3{margin:0;font-size:20px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:clamp(28px,4vw,44px);text-align:center}
+h3{margin:0 0 4px;font-size:21px}
 p{margin:0}
-.inicio{background:linear-gradient(#0a5fa8,var(--mar) 70%);text-align:center;padding-bottom:0}
+.inicio{background:linear-gradient(#0a5fa8,var(--mar) 70%);text-align:center;padding-bottom:clamp(40px,6vw,76px)}
 .inicio p{max-width:34em;margin:14px auto 24px;font-size:19px}
 .bajar{display:inline-block;background:var(--sol);color:var(--barra);font-weight:900;font-size:20px;text-decoration:none;padding:15px 30px;border-radius:14px;box-shadow:0 5px 0 #a16207}
 .bajar:active{transform:translateY(4px);box-shadow:0 1px 0 #a16207}
 a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .inicio small{display:block;margin:18px auto 34px;font-size:15px}
-.celular{background:var(--barra);border-radius:clamp(16px,3vw,38px) clamp(16px,3vw,38px) 0 0;padding:clamp(7px,1.2vw,15px) clamp(7px,1.2vw,15px) 0;max-width:1080px}
-.celular img{display:block;width:100%;height:auto;border-radius:clamp(10px,2.2vw,26px) clamp(10px,2.2vw,26px) 0 0}
+.celular{background:var(--barra);border-radius:clamp(16px,3vw,38px);padding:clamp(7px,1.2vw,15px);max-width:1000px;box-shadow:0 18px 40px #03264a80}
+.celular img{display:block;width:100%;height:auto;border-radius:clamp(10px,2.2vw,26px)}
+.orilla{display:block;position:relative;width:100%;height:clamp(34px,5vw,70px);margin:-2px 0;background:linear-gradient(var(--mar) 60%,#0b1226 60%)}
+.orilla+section{position:relative}
 .modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 48px}
+.modos{text-align:center}
 .modos p,.rivales p,ol p{color:var(--tenue)}
 .mesa{background:#0f5132}
 .rivales{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,4vw,48px);text-align:center}
@@ -43,6 +46,7 @@ li::before{content:counter(n);grid-row:span 2;width:44px;height:44px;border-radi
 .fin{text-align:center;margin-top:40px}
 footer{background:var(--barra);color:var(--tenue);font-size:15px;padding-block:28px}
 @media(max-width:640px){
+h2,.modos{text-align:left}
 .rivales{grid-template-columns:1fr;text-align:left}
 .rivales div{display:grid;grid-template-columns:96px 1fr;column-gap:16px;align-items:center}
 .rivales img{grid-row:1/4;margin:0}}
@@ -56,6 +60,11 @@ footer{background:var(--barra);color:var(--tenue);font-size:15px;padding-block:2
   <small>Gratis y en español. Android 9 o más nuevo, unos 70 MB.</small>
   <div class="celular"><img src="img/partida.webp" width="1800" height="810" alt="Una partida en el celular: la isla en el centro y los cuatro jugadores en las esquinas"></div>
 </section>
+<svg class="orilla" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+  <path fill="#38a3e0" d="M0 26q75-26 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V58H0z"/>
+  <path fill="#f5e6c8" d="M0 42q75-22 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V67H0z"/>
+  <path fill="#0b1226" d="M0 56q75-18 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V70H0z"/>
+</svg>
 <section>
   <h2>Jugá como te quede cómodo</h2>
   <div class="modos">
