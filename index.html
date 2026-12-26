@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ovejas y Ladrillos</title>
+<meta name="description" content="Colonizá una isla, comerciá y construí. Juego de estrategia gratis para Android, contra la compu o con amigos.">
+<meta property="og:title" content="Ovejas y Ladrillos">
+<meta property="og:description" content="Colonizá una isla, comerciá y construí. Gratis para Android.">
+<meta property="og:image" content="https://sebasechazu.github.io/ovejas-y-ladrillos-descargas/img/compartir.jpg">
+<link rel="icon" href="img/icono.png">
+<style>
+@font-face{font-family:Pixelify;src:url(letras/pixelify_sans.ttf);font-weight:400 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(letras/nunito.ttf);font-weight:200 1000;font-display:swap}
+:root{color-scheme:dark;--mar:#0b78c4;--hondo:#0b1226;--barra:#070d1f;--sol:#fbbf24;--tenue:#cbd5e1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--hondo);color:#fff;font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+section,footer{padding:clamp(36px,6vw,80px) max(5vw,16px)}
+section>*,footer>*{max-width:1160px;margin-inline:auto}
+h1,h2{font-family:Pixelify,Nunito,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,68px)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+h3{margin:0;font-size:20px}
+p{margin:0}
+.inicio{background:linear-gradient(#0a5fa8,var(--mar) 70%);text-align:center;padding-bottom:0}
+.inicio p{max-width:34em;margin:14px auto 24px;font-size:19px}
+.bajar{display:inline-block;background:var(--sol);color:var(--barra);font-weight:900;font-size:20px;text-decoration:none;padding:15px 30px;border-radius:14px;box-shadow:0 5px 0 #a16207}
+.bajar:active{transform:translateY(4px);box-shadow:0 1px 0 #a16207}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.inicio small{display:block;margin:18px auto 34px;font-size:15px}
+.celular{background:var(--barra);border-radius:clamp(16px,3vw,38px) clamp(16px,3vw,38px) 0 0;padding:clamp(7px,1.2vw,15px) clamp(7px,1.2vw,15px) 0;max-width:1080px}
+.celular img{display:block;width:100%;height:auto;border-radius:clamp(10px,2.2vw,26px) clamp(10px,2.2vw,26px) 0 0}
+.modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 48px}
+.modos p,.rivales p,ol p{color:var(--tenue)}
+.mesa{background:#0f5132}
+.rivales{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,4vw,48px);text-align:center}
+.rivales img{width:min(100%,190px);height:auto;border-radius:50%;border:5px solid;margin-bottom:14px}
+.rivales q{display:block;margin:6px 0;font-weight:800;color:#fff}
+.rivales p{color:#d7ebe0}
+ol{list-style:none;padding:0;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 48px;counter-reset:n}
+li{counter-increment:n;display:grid;grid-template:auto 1fr/44px 1fr;gap:4px 14px}
+li::before{content:counter(n);grid-row:span 2;width:44px;height:44px;border-radius:50%;background:#f5e6c8;color:var(--barra);display:grid;place-items:center;font-weight:900;font-size:20px}
+.fin{text-align:center;margin-top:40px}
+footer{background:var(--barra);color:var(--tenue);font-size:15px;padding-block:28px}
+@media(max-width:640px){
+.rivales{grid-template-columns:1fr;text-align:left}
+.rivales div{display:grid;grid-template-columns:96px 1fr;column-gap:16px;align-items:center}
+.rivales img{grid-row:1/4;margin:0}}
+</style>
+</head>
+<body>
+<section class="inicio">
+  <h1>Ovejas y Ladrillos</h1>
+  <p>Colonizá una isla, comerciá con tus vecinos y construí antes que ellos. Para jugar solo o con amigos.</p>
+  <a class="bajar" href="https://github.com/sebasechazu/ovejas-y-ladrillos-descargas/releases/latest/download/ovejas-y-ladrillos.apk">Descargar para Android</a>
+  <small>Gratis y en español. Android 9 o más nuevo, unos 70 MB.</small>
+  <div class="celular"><img src="img/partida.webp" width="1800" height="810" alt="Una partida en el celular: la isla en el centro y los cuatro jugadores en las esquinas"></div>
+</section>
+<section>
+  <h2>Jugá como te quede cómodo</h2>
+  <div class="modos">
+    <div><h3>Contra la compu</h3><p>De 2 a 4 jugadores y sin internet. Trae un tutorial para aprender jugando.</p></div>
+    <div><h3>En vivo con amigos</h3><p>Todos conectados a la vez, con chat y reloj. Si falta gente, se suma la compu.</p></div>
+    <div><h3>Por turnos</h3><p>Cada uno tiene 24 horas para jugar. El celular te avisa cuando te toca.</p></div>
+  </div>
+</section>
+<section class="mesa">
+  <h2>Te están esperando en la mesa</h2>
+  <div class="rivales">
+    <div><img src="img/yorch.webp" width="360" height="360" alt="" style="border-color:#2563eb"><h3>Yorch</h3><q>Así ganamos los dos.</q><p>Acepta casi cualquier cambio.</p></div>
+    <div><img src="img/turco.webp" width="360" height="360" alt="" style="border-color:#f59e0b"><h3>Turco</h3><q>Me estás fundiendo, pero dale.</q><p>Vive comerciando y va por los puertos.</p></div>
+    <div><img src="img/gushtavo.webp" width="360" height="360" alt="" style="border-color:#22c55e"><h3>Gushtavo</h3><q>Te hackeé, pibe.</q><p>Junta caballeros y va contra el que gana.</p></div>
+  </div>
+</section>
+<section>
+  <h2>Cómo se instala</h2>
+  <ol>
+    <li><h3>Descargalo desde el celular</h3><p>Tocá el botón y esperá a que termine.</p></li>
+    <li><h3>Abrí el archivo</h3><p>Android te va a pedir permiso para instalar apps desde el navegador. Es normal: el juego no está en la tienda.</p></li>
+    <li><h3>A jugar</h3><p>Cuando haya una versión nueva, el juego te avisa y no perdés tu partida.</p></li>
+  </ol>
+  <p class="fin"><a class="bajar" href="https://github.com/sebasechazu/ovejas-y-ladrillos-descargas/releases/latest/download/ovejas-y-ladrillos.apk">Descargar para Android</a></p>
+</section>
+<footer><p>© 2026 Sebas Echazú. Todos los derechos reservados.</p></footer>
+</body>
+</html>
