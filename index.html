@@ -35,6 +35,7 @@ a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 48px}
 .modos{text-align:center}
 .modos p,.rivales p,ol p{color:var(--tenue)}
+.video{display:block;width:min(100%,900px);height:auto;aspect-ratio:16/9;margin:0 auto 40px;border-radius:18px;background:#000}
 .pasos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3.5vw,40px)}
 .pasos figure{margin:0}
 .pasos figure:last-child{grid-column:1/-1;justify-self:center;width:min(100%,820px)}
@@ -74,6 +75,10 @@ h2,.modos{text-align:left}
 </svg>
 <section>
   <h2>De qué se trata</h2>
+  <video id="video" class="video" controls playsinline preload="none" poster="img/video.jpg" width="1280" height="720" aria-label="Video que presenta el juego, con carteles y música">
+    <source src="video/ovejas-y-ladrillos.mp4" type="video/mp4">
+    <a href="video/ovejas-y-ladrillos.mp4">Descargar el video</a>
+  </video>
   <div class="pasos">
     <figure><img src="img/llegada.webp" width="960" height="540" loading="lazy" alt="La oveja saluda desde un barquito que llega a una isla"><figcaption><h3>Llegás a una isla</h3><p>Está vacía y hay lugar para todos. Empieza la carrera.</p></figcaption></figure>
     <figure><img src="img/dados.webp" width="960" height="540" loading="lazy" alt="Dos dados grandes sobre la isla, con ovejas, ladrillos, troncos y trigo"><figcaption><h3>Tirás los dados</h3><p>Las parcelas que salen dan recursos a quienes construyeron al lado.</p></figcaption></figure>
